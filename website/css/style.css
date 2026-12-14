@@ -1065,10 +1065,23 @@ input:focus, textarea:focus { box-shadow: 0 0 0 2px rgba(99, 174, 39, 0.35); }
   .next-block { position: relative; left: auto; right: auto; bottom: auto; height: auto; padding: 14px 0 0; margin-top: 14px; }
   .scroll-hint { display: none; }
   .feature-grid, .mini-grid, .about-grid, .contact-grid, .product-grid { grid-template-columns: 1fr; }
-  .about-grid > .panel:last-child { position: static; max-height: none; overflow: visible; }
-  .about-grid > .panel:last-child { position: static; max-height: none; overflow: visible; }
-  .feature h3, .feature p, .mini h3, .mini p { max-width: 62%; }
+  .about-grid { align-items: start; }
+  .about-grid > .panel:last-child {
+    contain: none;
+    position: static;
+    align-self: auto;
+    max-height: none;
+    overflow: visible;
+  }
+  .feature h3, .feature p, .mini h3, .mini p { max-width: none; }
+  .feature, .mini { padding-right: calc(40% + 14px); }
+  .feature img, .mini img,
+  .mini-grid .mini:last-child:nth-child(odd) img { width: 40%; }
+  .feature-grid, .mini-grid { grid-auto-rows: 1fr; }
+  .feature p, .mini p { overflow: visible; display: block; -webkit-line-clamp: unset; }
   .footer { margin: 0 12px 20px; padding: 28px 20px 16px; }
+  .page { padding-bottom: 24px; }
+  .page { padding-bottom: 24px; }
   .footer-top { grid-template-columns: 1fr; gap: 28px; }
   .modal-card { grid-template-columns: 1fr; max-height: 92vh; overflow: auto; }
   .modal-card img.main { height: 46vh; }
@@ -1087,4 +1100,10 @@ input:focus, textarea:focus { box-shadow: 0 0 0 2px rgba(99, 174, 39, 0.35); }
 
 @media (min-width: 861px) and (max-width: 1200px) {
   .product-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 861px) {
+  .feature p, .mini p { max-width: 48%; }
+  #highlights { padding-bottom: 28px; }
+  #collection { padding-top: 0; }
 }
