@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us — Akash Nursery and Farm</title>
+  <meta name="description" content="Send a plant enquiry to Akash Nursery and Farm.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="frame">
+    <div class="sheet">
+      <header class="nav">
+        <a class="logo" href="index.html"><strong>Akash</strong><small>Nursery &amp; Farm</small></a>
+        <nav class="nav-links" id="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Product</a>
+          <a class="active" href="contact.html">Contact Us</a>
+          <a href="about.html">About Us</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="cart-btn" id="open-cart" type="button" aria-label="Open plant list">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M6 7h12l-1 13H7L6 7z"></path>
+              <path d="M9 7a3 3 0 0 1 6 0"></path>
+            </svg>
+            <span class="cart-badge" data-cart-count>0</span>
+          </button>
+          <button class="menu-btn" id="menu-btn" aria-label="Open menu"><span></span></button>
+        </div>
+      </header>
+      <main class="page">
+        <p class="page-kicker">Contact Us</p>
+        <h1>Tell us what you <em>need.</em></h1>
+        <p class="page-lede">Write your name and phone, and we will attach the plants already on your list. Copy the enquiry and share it with Akash Nursery and Farm.</p>
+        <div class="contact-grid">
+          <div class="panel">
+            <p class="kicker">Your plants</p>
+            <div id="enquiry-picks"></div>
+          </div>
+          <div class="panel">
+            <form id="enquiry-form">
+              <label>
+                <span>Name</span>
+                <input name="name" required autocomplete="name" placeholder="Your name">
+              </label>
+              <label>
+                <span>Phone</span>
+                <input name="phone" required autocomplete="tel" inputmode="tel" placeholder="Mobile number">
+              </label>
+              <label>
+                <span>Note</span>
+                <textarea name="note" placeholder="Size, quantity, or when you want to visit"></textarea>
+              </label>
+              <button class="send" type="submit">Prepare enquiry</button>
+            </form>
+            <div class="success" id="form-success" hidden>
+              <h3>Enquiry ready.</h3>
+              <p>Copy this and send it to the nursery on call or WhatsApp. Stock is confirmed from the nursery, not from this page.</p>
+              <pre id="success-copy" style="white-space:pre-wrap;font-family:inherit"></pre>
+              <button class="send" id="copy-enquiry" type="button">Copy enquiry</button>
+            </div>
+          </div>
+        </div>
+      </main>
+      <footer class="footer">
+        <div><strong>Akash</strong>Nursery and Farm</div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="products.html">Product</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="about.html">About Us</a>
+        </nav>
+      </footer>
+    </div>
+  </div>
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

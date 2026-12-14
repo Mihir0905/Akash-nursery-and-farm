@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akash Nursery and Farm</title>
+  <meta name="description" content="Akash Nursery and Farm. Indoor plants, outdoor plants, bonsai, showpiece foliage and pots from our nursery.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="frame">
+    <div class="sheet">
+      <header class="nav">
+        <a class="logo" href="index.html"><strong>Akash</strong><small>Nursery &amp; Farm</small></a>
+        <nav class="nav-links" id="nav-links">
+          <a class="active" href="index.html">Home</a>
+          <a href="products.html">Product</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="about.html">About Us</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="cart-btn" id="open-cart" type="button" aria-label="Open plant list">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M6 7h12l-1 13H7L6 7z"></path>
+              <path d="M9 7a3 3 0 0 1 6 0"></path>
+            </svg>
+            <span class="cart-badge" data-cart-count>0</span>
+          </button>
+          <button class="menu-btn" id="menu-btn" aria-label="Open menu"><span></span></button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="hero-ring" aria-hidden="true"></div>
+          <h1>Delivering <em>Plants,</em><br>Delivering <em>Happiness!</em></h1>
+          <p class="lede">Shop your favourite plants from Akash Nursery and Farm. Indoor greens, outdoor trees, bonsai, pots and more, grown and kept at our nursery.</p>
+          <a class="shop-now" href="products.html">Shop Now</a>
+          <p class="collection-note">Check out the new collection <a href="products.html">here.</a></p>
+        </div>
+        <div class="hero-visual">
+          <img id="hero-img" src="../dax%20plant/Pasted%20image%20%282%29.png" alt="Flowering plant in a white pot from Akash Nursery and Farm">
+          <div class="slide-no" id="slide-no">01</div>
+          <div class="next-block">
+            <p class="eyebrow">Next</p>
+            <h2 id="next-title">Indoor Plant</h2>
+            <p class="next-sub" id="next-sub">Greens for home and office.</p>
+            <div class="arrows">
+              <button class="arrow" id="hero-prev" type="button" aria-label="Previous plant">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"></path></svg>
+              </button>
+              <button class="arrow arrow-fill" id="hero-next" type="button" aria-label="Next plant">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"></path></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <button class="scroll-hint" id="scroll-down" type="button">Scroll Down<i></i></button>
+      </section>
+
+      <section class="band" id="highlights">
+        <div class="feature-grid" id="feature-grid"></div>
+      </section>
+
+      <section class="band" id="collection">
+        <div class="section-head">
+          <h2>The full <em>collection.</em></h2>
+          <p>Fresh, healthy plants from our own nursery. Find the one that makes your home feel alive.</p>
+        </div>
+        <div class="mini-grid" id="collection-grid"></div>
+      </section>
+
+      
+    </div>
+  </div>
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

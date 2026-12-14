@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product — Akash Nursery and Farm</title>
+  <meta name="description" content="Browse every plant collection at Akash Nursery and Farm.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="frame">
+    <div class="sheet">
+      <header class="nav">
+        <a class="logo" href="index.html"><strong>Akash</strong><small>Nursery &amp; Farm</small></a>
+        <nav class="nav-links" id="nav-links">
+          <a href="index.html">Home</a>
+          <a class="active" href="products.html">Product</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="about.html">About Us</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="cart-btn" id="open-cart" type="button" aria-label="Open plant list">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M6 7h12l-1 13H7L6 7z"></path>
+              <path d="M9 7a3 3 0 0 1 6 0"></path>
+            </svg>
+            <span class="cart-badge" data-cart-count>0</span>
+          </button>
+          <button class="menu-btn" id="menu-btn" aria-label="Open menu"><span></span></button>
+        </div>
+      </header>
+      <main class="page">
+        <p class="page-kicker">Product</p>
+        <h1 id="page-title">Plants for <em>home</em> and <em>farm.</em></h1>
+        <p class="page-lede">Every photo from the nursery folders. Prices are confirmed when you enquire, so nothing on this page is a guessed rate.</p>
+        <div class="filters" id="filters"></div>
+        <p class="result-count" id="result-count"></p>
+        <div class="product-grid" id="product-grid"></div>
+      </main>
+      <footer class="footer">
+        <div><strong>Akash</strong>Nursery and Farm</div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="products.html">Product</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="about.html">About Us</a>
+        </nav>
+      </footer>
+    </div>
+  </div>
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

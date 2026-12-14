@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us — Akash Nursery and Farm</title>
+  <meta name="description" content="About Akash Nursery and Farm. Indoor plants, outdoor plants, bonsai and pots.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="frame">
+    <div class="sheet">
+      <header class="nav">
+        <a class="logo" href="index.html"><strong>Akash</strong><small>Nursery &amp; Farm</small></a>
+        <nav class="nav-links" id="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Product</a>
+          <a href="contact.html">Contact Us</a>
+          <a class="active" href="about.html">About Us</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="cart-btn" id="open-cart" type="button" aria-label="Open plant list">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <path d="M6 7h12l-1 13H7L6 7z"></path>
+              <path d="M9 7a3 3 0 0 1 6 0"></path>
+            </svg>
+            <span class="cart-badge" data-cart-count>0</span>
+          </button>
+          <button class="menu-btn" id="menu-btn" aria-label="Open menu"><span></span></button>
+        </div>
+      </header>
+      <main class="page">
+        <p class="page-kicker">About Us</p>
+        <h1>Grown with care at <em>Akash.</em></h1>
+        <p class="page-lede">Akash Nursery and Farm keeps plants for homes, front gardens and open farms. What you see in the catalogue is photographed from our own stock.</p>
+        <div class="about-grid">
+          <div>
+            <div class="facts" id="about-stats"></div>
+            <div class="panel" style="margin-top:16px">
+              <p class="kicker">How to order</p>
+              <h2 style="letter-spacing:-0.04em;margin:8px 0 0">Make a list, then visit or enquire.</h2>
+              <p class="page-lede">Add the plants you want. On Contact Us, copy the list and share it with the nursery. We confirm what is in stock before anything is promised.</p>
+              <p><a class="shop-now" href="products.html">Shop Now</a></p>
+            </div>
+          </div>
+          <div class="panel" id="about-list"></div>
+        </div>
+      </main>
+      <footer class="footer">
+        <div><strong>Akash</strong>Nursery and Farm</div>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="products.html">Product</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="about.html">About Us</a>
+        </nav>
+      </footer>
+    </div>
+  </div>
+  <script src="js/catalog.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
